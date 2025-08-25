@@ -107,9 +107,11 @@ A arquitetura será baseada em **Cliente-Servidor Distribuído**:
 
 ## 6. Premissas, Restrições e Recomendações
 
-- **Premissa:** Comunicação constante entre equipes de UEg e UEv para integração.  
-- **Restrição:** Escopo limitado à modelagem, sem protótipo funcional.  
-- **Recomendações:**
-  - Criar ator “Mesário/Administrador” para iniciar/encerrar votação.  
-  - Garantir unicidade do voto com UEg como fonte da verdade.  
-  - Tratar cenários de contingência devido à operação offline da UEv.  
+- **Premissa:** As equipes responsáveis pelos módulos UEg e UEv manterão comunicação constante para garantir que a interface de integração entre os dois seja bem definida e consistente.
+
+- **Restrição:** O foco exclusivo é na modelagem. Nenhum protótipo funcional será desenvolvido.
+
+- **Recomendação:** Sugere-se a criação de um ator "Mesário" ou "Administrador da Seção" para a UEv, responsável por iniciar e encerrar a votação no terminal. Este é um exemplo de requisito que deve ser detalhado.
+
+- **Recomendação:** Para garantir a unicidade do voto, a UEg deve ser a fonte da verdade para a lista de eleitores. Uma vez que um eleitor vota em qualquer UEv e o resultado é sincronizado, a UEg deve ser capaz de invalidar futuras tentativas de voto daquele eleitor em outras urnas (cenário de contingência). A operação offline da UEv torna este um desafio complexo a ser bem modelado.
+
