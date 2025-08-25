@@ -1,4 +1,4 @@
-# Guia de Execução de Projeto: Sistema de Urna Eletrônica (UE)
+# Sistema de Urna Eletrônica (UE)
 
 ## 1. Visão Geral e Objetivos do Projeto
 
