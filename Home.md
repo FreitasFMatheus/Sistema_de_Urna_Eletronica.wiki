@@ -88,43 +88,51 @@ Atores:
 UC-G01 – Cadastrar UEv
 
 Descrição: O administrador cadastra uma nova urna de votação (UEv) no sistema. O UEg valida e armazena o registro, atribuindo um identificador único.
+
 <img width="1200" height="275" alt="image" src="https://github.com/user-attachments/assets/ae09d533-af2e-49e3-aaaa-dc115ae0432c" />
 
 
 UC-G02 – Cadastrar Candidatos
 
 Descrição: O administrador informa dados do candidato (cargo, nome, apelido, número, fotografia). O UEg valida e salva o registro, preparando a lista para envio às UEv.
+
 <img width="782" height="245" alt="image" src="https://github.com/user-attachments/assets/bfa592e6-c0cd-411d-bc24-29309c483f0d" />
 
 
 UC-G03 – Cadastrar Eleitores
 
 Descrição: O administrador importa/verifica a lista de eleitores a partir do banco de dados corporativo existente. O UEg valida os documentos e vincula os eleitores à eleição.
+
 <img width="1288" height="349" alt="image" src="https://github.com/user-attachments/assets/3ede86f7-a07e-4930-bd4d-05a6634a2839" />
 
 UC-G04 – Preparar Eleição
 
 Descrição: O administrador reúne listas de candidatos e eleitores, gera pacotes assinados e envia para as UEv. Cada UEv é marcada como validada e pronta para operar.
+
 <img width="1286" height="309" alt="image" src="https://github.com/user-attachments/assets/08399ddc-a771-4212-8081-7be08061dbf6" />
 
 UC-G05 – Receber Resultados
 
 Descrição: Após o encerramento da votação, a UEv transmite o boletim de resultados. O UEg recebe, valida a assinatura e integra os dados.
+
 <img width="749" height="248" alt="image" src="https://github.com/user-attachments/assets/d654fcd4-d12f-4395-9069-3433a9c8cef7" />
 
 UC-G06 – Totalizar Votos
 
 Descrição: O administrador solicita a totalização. O UEg soma os boletins de todas as UEv, contabiliza votos válidos, brancos, nulos e ausentes, e gera relatórios consolidados.
+
 <img width="1452" height="400" alt="image" src="https://github.com/user-attachments/assets/c9feab8e-beda-475d-a3a4-0c4d4f00575a" />
 
 UC-V01 – Autenticar Eleitor
 
 Descrição: O eleitor informa seu número de inscrição e realiza validação biométrica. Se os dados forem válidos, a UEv habilita o eleitor para votar.
+
 <img width="1342" height="321" alt="image" src="https://github.com/user-attachments/assets/cb51fe56-ec07-4c7a-afbe-3f84a3bf33bc" />
 
 UC-V02 – Votar em Candidato
 
 Descrição: O eleitor digita o número do candidato, confirma sua escolha e o sistema registra o voto.
+
 <img width="580" height="185" alt="image" src="https://github.com/user-attachments/assets/964115e7-ae64-48fc-afde-7a10389ce361" />
 
 UC-V03 – Corrigir Voto
