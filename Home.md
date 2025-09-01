@@ -77,7 +77,86 @@ Esta seção detalha os requisitos iniciais fornecidos, que devem ser a base par
 
 ---
 
-## 4. Arquitetura da Solução Proposta
+## 4. Casos de Uso
+
+
+Atores:
+
+<img width="865" height="271" alt="image" src="https://github.com/user-attachments/assets/f0cd6b88-46a0-4370-a709-ecd7a9974a3a" />
+
+
+UC-G01 – Cadastrar UEv
+
+Descrição: O administrador cadastra uma nova urna de votação (UEv) no sistema. O UEg valida e armazena o registro, atribuindo um identificador único.
+<img width="1200" height="275" alt="image" src="https://github.com/user-attachments/assets/ae09d533-af2e-49e3-aaaa-dc115ae0432c" />
+
+
+UC-G02 – Cadastrar Candidatos
+
+Descrição: O administrador informa dados do candidato (cargo, nome, apelido, número, fotografia). O UEg valida e salva o registro, preparando a lista para envio às UEv.
+<img width="782" height="245" alt="image" src="https://github.com/user-attachments/assets/bfa592e6-c0cd-411d-bc24-29309c483f0d" />
+
+
+UC-G03 – Cadastrar Eleitores
+
+Descrição: O administrador importa/verifica a lista de eleitores a partir do banco de dados corporativo existente. O UEg valida os documentos e vincula os eleitores à eleição.
+<img width="1288" height="349" alt="image" src="https://github.com/user-attachments/assets/3ede86f7-a07e-4930-bd4d-05a6634a2839" />
+
+UC-G04 – Preparar Eleição
+
+Descrição: O administrador reúne listas de candidatos e eleitores, gera pacotes assinados e envia para as UEv. Cada UEv é marcada como validada e pronta para operar.
+<img width="1286" height="309" alt="image" src="https://github.com/user-attachments/assets/08399ddc-a771-4212-8081-7be08061dbf6" />
+
+UC-G05 – Receber Resultados
+
+Descrição: Após o encerramento da votação, a UEv transmite o boletim de resultados. O UEg recebe, valida a assinatura e integra os dados.
+<img width="749" height="248" alt="image" src="https://github.com/user-attachments/assets/d654fcd4-d12f-4395-9069-3433a9c8cef7" />
+
+UC-G06 – Totalizar Votos
+
+Descrição: O administrador solicita a totalização. O UEg soma os boletins de todas as UEv, contabiliza votos válidos, brancos, nulos e ausentes, e gera relatórios consolidados.
+<img width="1452" height="400" alt="image" src="https://github.com/user-attachments/assets/c9feab8e-beda-475d-a3a4-0c4d4f00575a" />
+
+UC-V01 – Autenticar Eleitor
+
+Descrição: O eleitor informa seu número de inscrição e realiza validação biométrica. Se os dados forem válidos, a UEv habilita o eleitor para votar.
+<img width="1342" height="321" alt="image" src="https://github.com/user-attachments/assets/cb51fe56-ec07-4c7a-afbe-3f84a3bf33bc" />
+
+UC-V02 – Votar em Candidato
+
+Descrição: O eleitor digita o número do candidato, confirma sua escolha e o sistema registra o voto.
+<img width="580" height="185" alt="image" src="https://github.com/user-attachments/assets/964115e7-ae64-48fc-afde-7a10389ce361" />
+
+UC-V03 – Corrigir Voto
+
+Descrição: Antes de confirmar, o eleitor pode corrigir sua escolha. A UEv apaga o voto anterior e permite uma nova seleção.
+
+<img width="554" height="186" alt="image" src="https://github.com/user-attachments/assets/91315ee8-001f-40e6-82b8-efe3250d63b7" />
+
+UC-V04 – Votar em Branco
+
+Descrição: O eleitor escolhe a opção “Branco” e a UEv registra o voto em branco.
+
+<img width="538" height="192" alt="image" src="https://github.com/user-attachments/assets/ec5e4975-59f5-4e89-a52d-042fd81cfcf7" />
+
+UC-V05 – Votar Nulo
+
+Descrição: O eleitor digita um número inválido, confirma, e a UEv registra o voto nulo.
+
+<img width="535" height="187" alt="image" src="https://github.com/user-attachments/assets/1b28ed44-5c4c-4e7c-aa2f-780a3b9697cd" />
+
+UC-V06 – Encerrar Votação
+
+Descrição: Ao final do período de votação, a UEv encerra a coleta de votos, apura internamente e gera o boletim que será enviado ao UEg.
+
+<img width="572" height="179" alt="image" src="https://github.com/user-attachments/assets/2285318b-e111-44b2-88c6-66afcdfaedf6" />
+
+
+
+
+---
+
+## 5. Arquitetura da Solução Proposta
 
 A arquitetura será baseada em um modelo **Cliente-Servidor Distribuído**.
 
@@ -94,7 +173,7 @@ A arquitetura será baseada em um modelo **Cliente-Servidor Distribuído**.
 
 ---
 
-## 5. Fases do Projeto (Plano de Execução)
+## 6. Fases do Projeto (Plano de Execução)
 
 O projeto será dividido nas seguintes fases, focadas na modelagem:
 
@@ -120,7 +199,7 @@ O projeto será dividido nas seguintes fases, focadas na modelagem:
 
 ---
 
-## 6. Premissas, Restrições e Recomendações
+## 7. Premissas, Restrições e Recomendações
 
 - **Premissa:** As equipes responsáveis pelos módulos UEg e UEv manterão comunicação constante para garantir que a interface de integração entre os dois seja bem definida e consistente.  
 - **Restrição:** O foco exclusivo é na modelagem. Nenhum protótipo funcional será desenvolvido.  
