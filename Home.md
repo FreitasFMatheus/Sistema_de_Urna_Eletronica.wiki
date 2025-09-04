@@ -77,88 +77,85 @@ Esta seção detalha os requisitos iniciais fornecidos, que devem ser a base par
 
 ---
 
-## 4. Casos de Uso
+4. Casos de Uso
+Atores
 
+Eleitor – interage com o terminal de votação (UEv) para autenticar e registrar seu voto.
 
-Atores:
-
-<img width="865" height="271" alt="image" src="https://github.com/user-attachments/assets/f0cd6b88-46a0-4370-a709-ecd7a9974a3a" />
-
+Adm (Administrador/Mesário) – gerencia urnas, candidatos e eleitores, prepara e encerra a eleição, totaliza e valida resultados (via UEg).
 
 UC-G01 – Cadastrar UEv
 
-Descrição: O administrador cadastra uma nova urna de votação (UEv) no sistema. O UEg valida e armazena o registro, atribuindo um identificador único.
+Descrição: O administrador cadastra uma nova urna de votação. O Sistema UE (UEg) valida e armazena o registro, atribuindo um identificador único.
 
-<img width="1200" height="275" alt="image" src="https://github.com/user-attachments/assets/ae09d533-af2e-49e3-aaaa-dc115ae0432c" />
+<img width="867" height="283" alt="image" src="https://github.com/user-attachments/assets/d3cadc3d-c96a-40fc-977f-aa92bac15394" />
 
 
 UC-G02 – Cadastrar Candidatos
 
-Descrição: O administrador informa dados do candidato (cargo, nome, apelido, número, fotografia). O UEg valida e salva o registro, preparando a lista para envio às UEv.
+Descrição: O administrador informa dados do candidato (cargo, nome, apelido, número, fotografia). O Sistema UE (UEg) valida e salva o registro, preparando a lista para envio às urnas de votação.
 
-<img width="782" height="245" alt="image" src="https://github.com/user-attachments/assets/bfa592e6-c0cd-411d-bc24-29309c483f0d" />
-
+<img width="860" height="287" alt="image" src="https://github.com/user-attachments/assets/ad045326-e9f4-4aca-bbac-bd20ae5174a5" />
 
 UC-G03 – Cadastrar Eleitores
 
-Descrição: O administrador importa/verifica a lista de eleitores a partir do banco de dados corporativo existente. O UEg valida os documentos e vincula os eleitores à eleição.
+Descrição: O administrador importa/verifica a lista de eleitores a partir do banco de dados existente. O Sistema UE (UEg) valida os documentos e vincula os eleitores ao pleito.
 
-<img width="1288" height="349" alt="image" src="https://github.com/user-attachments/assets/3ede86f7-a07e-4930-bd4d-05a6634a2839" />
+<img width="832" height="282" alt="image" src="https://github.com/user-attachments/assets/6a69668e-fd82-4730-9877-28eca81461a8" />
 
 UC-G04 – Preparar Eleição
 
-Descrição: O administrador reúne listas de candidatos e eleitores, gera pacotes assinados e envia para as UEv. Cada UEv é marcada como validada e pronta para operar.
+Descrição: O administrador reúne listas de candidatos e eleitores, gera pacotes assinados e envia para as urnas de votação. Cada UEv é marcada como pronta para operar.
 
-<img width="1286" height="309" alt="image" src="https://github.com/user-attachments/assets/08399ddc-a771-4212-8081-7be08061dbf6" />
+<img width="819" height="258" alt="image" src="https://github.com/user-attachments/assets/918a3ee7-d0ad-41ec-b6b2-09f7d73ac9ca" />
 
 UC-G05 – Receber Resultados
 
-Descrição: Após o encerramento da votação, a UEv transmite o boletim de resultados. O UEg recebe, valida a assinatura e integra os dados.
+Descrição: Após o encerramento da votação, cada UEv transmite o boletim de resultados. O Sistema UE (UEg) recebe, valida as assinaturas e integra os dados.
 
-<img width="749" height="248" alt="image" src="https://github.com/user-attachments/assets/d654fcd4-d12f-4395-9069-3433a9c8cef7" />
+<img width="864" height="287" alt="image" src="https://github.com/user-attachments/assets/98de47cb-9f2d-4211-8848-6aef490eb8b2" />
 
 UC-G06 – Totalizar Votos
 
-Descrição: O administrador solicita a totalização. O UEg soma os boletins de todas as UEv, contabiliza votos válidos, brancos, nulos e ausentes, e gera relatórios consolidados.
+Descrição: O administrador solicita a totalização. O Sistema UE (UEg) soma os boletins de todas as urnas, contabiliza votos válidos, brancos, nulos e ausentes, e gera relatórios consolidados.
 
-<img width="1452" height="400" alt="image" src="https://github.com/user-attachments/assets/c9feab8e-beda-475d-a3a4-0c4d4f00575a" />
+<img width="855" height="271" alt="image" src="https://github.com/user-attachments/assets/0d372b59-9b08-4aec-989f-281100f131d6" />
+
+UC-G07 – Encerrar Votação
+
+Descrição: Ao final do período de votação, o administrador comanda o encerramento. O Sistema UE (UEg) bloqueia novas autenticações, solicita os boletins de cada UEv e consolida os resultados para envio e auditoria.
+
+<img width="846" height="280" alt="image" src="https://github.com/user-attachments/assets/cf6d465c-5175-4740-9ae6-3e1ed5650ffe" />
 
 UC-V01 – Autenticar Eleitor
 
-Descrição: O eleitor informa seu número de inscrição e realiza validação biométrica. Se os dados forem válidos, a UEv habilita o eleitor para votar.
+Descrição: O eleitor informa seu número de inscrição e realiza validação biométrica. Se os dados forem válidos, o Sistema UE (UEv) habilita o eleitor para votar.
 
-<img width="1342" height="321" alt="image" src="https://github.com/user-attachments/assets/cb51fe56-ec07-4c7a-afbe-3f84a3bf33bc" />
+<img width="761" height="266" alt="image" src="https://github.com/user-attachments/assets/e286abaa-65ba-4895-89ea-b2f04a83ccb9" />
 
-UC-V02 – Votar em Candidato
+UC-V02 – Registrar Voto
 
-Descrição: O eleitor digita o número do candidato, confirma sua escolha e o sistema registra o voto.
+Descrição: O eleitor digita o número do candidato, confirma sua escolha e o Sistema UE (UEv) registra o voto.
 
-<img width="580" height="185" alt="image" src="https://github.com/user-attachments/assets/964115e7-ae64-48fc-afde-7a10389ce361" />
+<img width="782" height="272" alt="image" src="https://github.com/user-attachments/assets/72c5070b-f2d6-4237-809a-446bdcf7b8f8" />
 
-UC-V03 – Corrigir Voto
+UC-V03 – Corrigir Voto (extensão de Registrar Voto)
 
-Descrição: Antes de confirmar, o eleitor pode corrigir sua escolha. A UEv apaga o voto anterior e permite uma nova seleção.
+Descrição: Antes de confirmar, o eleitor pode corrigir sua escolha. O Sistema UE (UEv) apaga a seleção anterior e permite uma nova entrada.
 
-<img width="554" height="186" alt="image" src="https://github.com/user-attachments/assets/91315ee8-001f-40e6-82b8-efe3250d63b7" />
+<img width="796" height="253" alt="image" src="https://github.com/user-attachments/assets/aa37f322-6729-4617-a920-b811d5b8367c" />
 
-UC-V04 – Votar em Branco
+UC-V04 – Votar em Branco (extensão de Registrar Voto)
 
-Descrição: O eleitor escolhe a opção “Branco” e a UEv registra o voto em branco.
+Descrição: O eleitor seleciona a opção “Branco” e o Sistema UE (UEv) registra o voto em branco.
 
-<img width="538" height="192" alt="image" src="https://github.com/user-attachments/assets/ec5e4975-59f5-4e89-a52d-042fd81cfcf7" />
+<img width="765" height="257" alt="image" src="https://github.com/user-attachments/assets/4abdbe6a-9fe9-459d-a5a3-dcf97b531350" />
 
-UC-V05 – Votar Nulo
+UC-V05 – Votar Nulo (extensão de Registrar Voto)
 
-Descrição: O eleitor digita um número inválido, confirma, e a UEv registra o voto nulo.
+Descrição: O eleitor digita um número inválido, confirma, e o Sistema UE (UEv) registra o voto nulo.
 
-<img width="535" height="187" alt="image" src="https://github.com/user-attachments/assets/1b28ed44-5c4c-4e7c-aa2f-780a3b9697cd" />
-
-UC-V06 – Encerrar Votação
-
-Descrição: Ao final do período de votação, a UEv encerra a coleta de votos, apura internamente e gera o boletim que será enviado ao UEg.
-
-<img width="572" height="179" alt="image" src="https://github.com/user-attachments/assets/2285318b-e111-44b2-88c6-66afcdfaedf6" />
-
+<img width="783" height="287" alt="image" src="https://github.com/user-attachments/assets/049dcb6b-b2d0-4795-ab1e-0ba891366bba" />
 
 
 
