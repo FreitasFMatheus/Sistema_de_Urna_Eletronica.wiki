@@ -80,7 +80,7 @@ Esta seção detalha os requisitos iniciais fornecidos, que devem ser a base par
 ### 4. Casos de Uso
 Atores:
 
-<img width="372" height="199" alt="image" src="https://github.com/user-attachments/assets/26eb5072-408f-4add-a98c-05bcb6943270" />
+<img width="696" height="267" alt="image" src="https://github.com/user-attachments/assets/edbdf969-7822-4535-9ba9-1a82c4ce4379" />
 
 
 Eleitor – interage com o terminal de votação (UEv) para autenticar e registrar seu voto.
@@ -97,19 +97,19 @@ UC-G01 – Cadastrar UEv
 
 Descrição: O administrador cadastra uma nova urna de votação. O Sistema UE (UEg) valida e armazena o registro, atribuindo um identificador único.
 
-<img width="696" height="267" alt="image" src="https://github.com/user-attachments/assets/877ca336-ec09-4440-b1f7-a8325e76a459" />
+<img width="1028" height="340" alt="image" src="https://github.com/user-attachments/assets/52b45822-09b6-4084-889d-706ba27872c1" />
 
 
 UC-G02 – Cadastrar Candidatos
 
-Descrição: O administrador informa dados do candidato (cargo, nome, apelido, número, fotografia). O Sistema UE (UEg) valida e salva o registro, preparando a lista para envio às urnas de votação.
+Descrição: O administrador informa dados do candidato vindo do banco de dados descrito em UC-DB02 (cargo, nome, apelido, número, fotografia). O Sistema UE (UEg) valida e salva o registro, preparando a lista para envio às urnas de votação.
 
 <img width="860" height="287" alt="image" src="https://github.com/user-attachments/assets/ad045326-e9f4-4aca-bbac-bd20ae5174a5" />
 
 
 UC-G03 – Cadastrar Eleitores
 
-Descrição: O administrador importa/verifica a lista de eleitores a partir do banco de dados existente. O Sistema UE (UEg) valida os documentos e vincula os eleitores ao pleito.
+Descrição: O administrador importa/verifica a lista de eleitores a partir do banco de dados existente descrito em UC-DB02. O Sistema UE (UEg) valida os documentos e vincula os eleitores ao pleito.
 
 <img width="832" height="282" alt="image" src="https://github.com/user-attachments/assets/6a69668e-fd82-4730-9877-28eca81461a8" />
 
@@ -130,7 +130,7 @@ Descrição: Após o encerramento da votação, cada UEv transmite o boletim de 
 
 UC-G06 – Totalizar Votos
 
-Descrição: O administrador solicita a totalização. O Sistema UE (UEg) soma os boletins de todas as urnas, contabiliza votos válidos, brancos, nulos e ausentes, e gera relatórios consolidados.
+Descrição: O administrador solicita a totalização. O Sistema UE (UEg) soma os boletins de todas as urnas, contabiliza votos válidos, brancos, nulos e ausentes, e gera relatórios consolidados para ser enviado para banco de dados da empresa descrito em UC-DB03.
 
 <img width="855" height="271" alt="image" src="https://github.com/user-attachments/assets/0d372b59-9b08-4aec-989f-281100f131d6" />
 
@@ -184,14 +184,14 @@ Banco de dados:
 
 UC-DB01 - Enviar dados de Eleitores:
 
-Descrição: O Banco de dados envia para o sistema os identificadores de cada eleitor
+Descrição: O Banco de dados envia para o sistema os identificadores e dados de cada eleitor complementado UC-G03.
 
 <img width="907" height="315" alt="image" src="https://github.com/user-attachments/assets/9623a67b-52e6-4daa-a504-fc7adb7be902" />
 
 
 UC-DB02 - Enviar dados de Candidatos:
 
-Descrição: O Banco de dados envia para o sistema os identificadores de cada candidato
+Descrição: O Banco de dados envia para o sistema os identificadores e dados de cada candidato complementado UC-G02.
 
 <img width="907" height="315" alt="image" src="https://github.com/user-attachments/assets/6f0e802e-6836-4332-b9f8-55320e95a782" />
 
