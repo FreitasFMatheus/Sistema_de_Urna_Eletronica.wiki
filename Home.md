@@ -87,11 +87,17 @@ Eleitor – interage com o terminal de votação (UEv) para autenticar e registr
 
 Adm (Administrador/Mesário) – gerencia urnas, candidatos e eleitores, prepara e encerra a eleição, totaliza e valida resultados (via UEg).
 
+Banco de dados da Entidade -  de onde vem as informações necessárias para identificação de cada candidato/ eleitor
+
+Nota: a nomenclatura UEg e UEv nos campos abaixo são apenas para identificação e guia visual para o processo de desenvolvimento, todas elas contam apenas como um sistema único e singular que é desenvolvido durante o projeto, a separação da nomenclatura de UEg e UEv é apenas um guia e deve ser lida apenas como "Sistema".
+
+## UEg Casos:
+
 UC-G01 – Cadastrar UEv
 
 Descrição: O administrador cadastra uma nova urna de votação. O Sistema UE (UEg) valida e armazena o registro, atribuindo um identificador único.
 
-<img width="867" height="283" alt="image" src="https://github.com/user-attachments/assets/d3cadc3d-c96a-40fc-977f-aa92bac15394" />
+<img width="696" height="267" alt="image" src="https://github.com/user-attachments/assets/877ca336-ec09-4440-b1f7-a8325e76a459" />
 
 
 UC-G02 – Cadastrar Candidatos
@@ -100,11 +106,13 @@ Descrição: O administrador informa dados do candidato (cargo, nome, apelido, n
 
 <img width="860" height="287" alt="image" src="https://github.com/user-attachments/assets/ad045326-e9f4-4aca-bbac-bd20ae5174a5" />
 
+
 UC-G03 – Cadastrar Eleitores
 
 Descrição: O administrador importa/verifica a lista de eleitores a partir do banco de dados existente. O Sistema UE (UEg) valida os documentos e vincula os eleitores ao pleito.
 
 <img width="832" height="282" alt="image" src="https://github.com/user-attachments/assets/6a69668e-fd82-4730-9877-28eca81461a8" />
+
 
 UC-G04 – Preparar Eleição
 
@@ -112,11 +120,13 @@ Descrição: O administrador reúne listas de candidatos e eleitores, gera pacot
 
 <img width="819" height="258" alt="image" src="https://github.com/user-attachments/assets/918a3ee7-d0ad-41ec-b6b2-09f7d73ac9ca" />
 
+
 UC-G05 – Receber Resultados
 
 Descrição: Após o encerramento da votação, cada UEv transmite o boletim de resultados. O Sistema UE (UEg) recebe, valida as assinaturas e integra os dados.
 
 <img width="864" height="287" alt="image" src="https://github.com/user-attachments/assets/98de47cb-9f2d-4211-8848-6aef490eb8b2" />
+
 
 UC-G06 – Totalizar Votos
 
@@ -124,11 +134,16 @@ Descrição: O administrador solicita a totalização. O Sistema UE (UEg) soma o
 
 <img width="855" height="271" alt="image" src="https://github.com/user-attachments/assets/0d372b59-9b08-4aec-989f-281100f131d6" />
 
+
 UC-G07 – Encerrar Votação
 
 Descrição: Ao final do período de votação, o administrador comanda o encerramento. O Sistema UE (UEg) bloqueia novas autenticações, solicita os boletins de cada UEv e consolida os resultados para envio e auditoria.
 
 <img width="846" height="280" alt="image" src="https://github.com/user-attachments/assets/cf6d465c-5175-4740-9ae6-3e1ed5650ffe" />
+
+
+
+## UEv casos:
 
 UC-V01 – Autenticar Eleitor
 
@@ -136,11 +151,13 @@ Descrição: O eleitor informa seu número de inscrição e realiza validação 
 
 <img width="761" height="266" alt="image" src="https://github.com/user-attachments/assets/e286abaa-65ba-4895-89ea-b2f04a83ccb9" />
 
+
 UC-V02 – Registrar Voto
 
 Descrição: O eleitor digita o número do candidato, confirma sua escolha e o Sistema UE (UEv) registra o voto.
 
 <img width="782" height="272" alt="image" src="https://github.com/user-attachments/assets/72c5070b-f2d6-4237-809a-446bdcf7b8f8" />
+
 
 UC-V03 – Corrigir Voto (extensão de Registrar Voto)
 
@@ -148,17 +165,44 @@ Descrição: Antes de confirmar, o eleitor pode corrigir sua escolha. O Sistema 
 
 <img width="796" height="253" alt="image" src="https://github.com/user-attachments/assets/aa37f322-6729-4617-a920-b811d5b8367c" />
 
+
 UC-V04 – Votar em Branco (extensão de Registrar Voto)
 
 Descrição: O eleitor seleciona a opção “Branco” e o Sistema UE (UEv) registra o voto em branco.
 
 <img width="765" height="257" alt="image" src="https://github.com/user-attachments/assets/4abdbe6a-9fe9-459d-a5a3-dcf97b531350" />
 
+
 UC-V05 – Votar Nulo (extensão de Registrar Voto)
 
 Descrição: O eleitor digita um número inválido, confirma, e o Sistema UE (UEv) registra o voto nulo.
 
 <img width="783" height="287" alt="image" src="https://github.com/user-attachments/assets/049dcb6b-b2d0-4795-ab1e-0ba891366bba" />
+
+
+Banco de dados:
+
+UC-DB01 - Enviar dados de Eleitores:
+
+Descrição: O Banco de dados envia para o sistema os identificadores de cada eleitor
+
+<img width="907" height="315" alt="image" src="https://github.com/user-attachments/assets/9623a67b-52e6-4daa-a504-fc7adb7be902" />
+
+
+UC-DB02 - Enviar dados de Candidatos:
+
+Descrição: O Banco de dados envia para o sistema os identificadores de cada candidato
+
+<img width="907" height="315" alt="image" src="https://github.com/user-attachments/assets/6f0e802e-6836-4332-b9f8-55320e95a782" />
+
+
+UC-DB03 - Recebe dados da Eleição:
+
+Descrição: O Banco de dados recebe os dados da eleição como resultado numero de votos em cada candidato, numero de votos em branco, basicamente os registros gerados em UC-G06
+
+<img width="907" height="315" alt="image" src="https://github.com/user-attachments/assets/3a1d70bc-fcfc-4571-bfb2-491d0a913cb1" />
+
+
 
 
 
@@ -213,3 +257,11 @@ O projeto será dividido nas seguintes fases, focadas na modelagem:
 - **Restrição:** O foco exclusivo é na modelagem. Nenhum protótipo funcional será desenvolvido.  
 - **Recomendação:** Sugere-se a criação de um ator "Mesário" ou "Administrador da Seção" para a UEv, responsável por iniciar e encerrar a votação no terminal. Este é um exemplo de requisito que deve ser detalhado.  
 - **Recomendação:** Para garantir a unicidade do voto, a UEg deve ser a fonte da verdade para a lista de eleitores. Uma vez que um eleitor vota em qualquer UEv e o resultado é sincronizado, a UEg deve ser capaz de invalidar futuras tentativas de voto daquele eleitor em outras urnas (cenário de contingência). A operação offline da UEv torna este um desafio complexo a ser bem modelado.  
+
+
+---
+
+## 8. Diagrama de Classes:
+
+<img width="1327" height="766" alt="image" src="https://github.com/user-attachments/assets/5127f63d-a2c2-46aa-a50a-9d022ebff7d7" />
+
