@@ -77,7 +77,7 @@ Esta seção detalha os requisitos iniciais fornecidos, que devem ser a base par
 
 ---
 
-4. Casos de Uso
+###4. Casos de Uso
 Atores:
 
 <img width="372" height="199" alt="image" src="https://github.com/user-attachments/assets/26eb5072-408f-4add-a98c-05bcb6943270" />
