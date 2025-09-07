@@ -179,8 +179,9 @@ Descrição: O eleitor digita um número inválido, confirma, e o Sistema UE (UE
 
 <img width="783" height="287" alt="image" src="https://github.com/user-attachments/assets/049dcb6b-b2d0-4795-ab1e-0ba891366bba" />
 
+---
 
-Banco de dados:
+## Banco de dados casos:
 
 UC-DB01 - Enviar dados de Eleitores:
 
