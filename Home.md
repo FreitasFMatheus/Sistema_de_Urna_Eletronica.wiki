@@ -266,3 +266,64 @@ O projeto será dividido nas seguintes fases, focadas na modelagem:
 
 <img width="1327" height="766" alt="image" src="https://github.com/user-attachments/assets/5127f63d-a2c2-46aa-a50a-9d022ebff7d7" />
 
+
+
+
+---
+
+
+
+## 9.Diagrama de Sequência:
+
+
+
+## UEg Casos:
+
+UC-G01 – Cadastrar UEv
+
+<img width="554" height="435" alt="image" src="https://github.com/user-attachments/assets/e31bcf3f-c6b2-4403-85ef-26b4df30e4eb" />
+
+UC-G02 – Cadastrar Candidatos
+
+<img width="987" height="475" alt="image" src="https://github.com/user-attachments/assets/6ca338b5-844a-47db-a13d-265a044c652e" />
+
+UC-G03 – Cadastrar Eleitores
+
+<img width="767" height="424" alt="image" src="https://github.com/user-attachments/assets/27f53d05-b854-4f71-bbbe-3079cbd4dbc0" />
+
+UC-G04 – Preparar Eleição
+
+
+UC-G05 – Receber Resultados
+
+UC-G06 – Totalizar Votos
+
+UC-G07 – Encerrar Votação
+
+
+
+---
+## UEv casos:
+
+UC-V01 – Autenticar Eleitor
+
+UC-V02 – Registrar Voto
+
+UC-V03 – Corrigir Voto (extensão de Registrar Voto)
+
+UC-V04 – Votar em Branco (extensão de Registrar Voto)
+
+UC-V05 – Votar Nulo (extensão de Registrar Voto)
+
+
+
+---
+## Banco de dados casos:
+
+UC-DB01 - Enviar dados de Eleitores:
+
+UC-DB02 - Enviar dados de Candidatos:
+
+UC-DB03 - Recebe dados da Eleição:
+
+
