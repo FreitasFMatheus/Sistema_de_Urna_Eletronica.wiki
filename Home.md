@@ -293,10 +293,15 @@ UC-G03 – Cadastrar Eleitores
 
 UC-G04 – Preparar Eleição
 
+<img width="742" height="493" alt="image" src="https://github.com/user-attachments/assets/9ee3e4ad-5d1e-4433-9c12-217c855c2f4d" />
 
 UC-G05 – Receber Resultados
 
+<img width="656" height="445" alt="image" src="https://github.com/user-attachments/assets/97525cfc-77a9-432c-9210-a0fd05f94cac" />
+
 UC-G06 – Totalizar Votos
+
+<img width="703" height="492" alt="image" src="https://github.com/user-attachments/assets/cf92aa3e-3b54-4ec7-b3a4-af9119eb450d" />
 
 UC-G07 – Encerrar Votação
 
