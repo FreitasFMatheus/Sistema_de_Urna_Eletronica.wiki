@@ -305,6 +305,8 @@ UC-G06 – Totalizar Votos
 
 UC-G07 – Encerrar Votação
 
+<img width="645" height="443" alt="image" src="https://github.com/user-attachments/assets/c380d8be-88ff-4310-a559-658e52024893" />
+
 
 
 ---
@@ -312,13 +314,23 @@ UC-G07 – Encerrar Votação
 
 UC-V01 – Autenticar Eleitor
 
+<img width="524" height="522" alt="image" src="https://github.com/user-attachments/assets/793a6363-08f1-46b7-9391-777bda8ae184" />
+
 UC-V02 – Registrar Voto
+
+<img width="596" height="445" alt="image" src="https://github.com/user-attachments/assets/eeb6590d-ce28-4329-bd11-a91ee18251bb" />
 
 UC-V03 – Corrigir Voto (extensão de Registrar Voto)
 
+<img width="615" height="440" alt="image" src="https://github.com/user-attachments/assets/523c2a68-d3a1-45cc-90fa-c36eca54dd4e" />
+
 UC-V04 – Votar em Branco (extensão de Registrar Voto)
 
+<img width="540" height="332" alt="image" src="https://github.com/user-attachments/assets/376beda7-294d-4228-8a07-26cc2b0e3d89" />
+
 UC-V05 – Votar Nulo (extensão de Registrar Voto)
+
+<img width="562" height="477" alt="image" src="https://github.com/user-attachments/assets/360c2dc0-b009-4577-ad4e-ee255f5b53b7" />
 
 
 
@@ -327,8 +339,13 @@ UC-V05 – Votar Nulo (extensão de Registrar Voto)
 
 UC-DB01 - Enviar dados de Eleitores:
 
+<img width="622" height="368" alt="image" src="https://github.com/user-attachments/assets/bf7b40be-fafb-4dee-a76b-deaf842ce061" />
+
 UC-DB02 - Enviar dados de Candidatos:
+
+<img width="703" height="363" alt="image" src="https://github.com/user-attachments/assets/e73ad758-d42e-4153-9cd8-bf969c5b4104" />
 
 UC-DB03 - Recebe dados da Eleição:
 
+<img width="674" height="331" alt="image" src="https://github.com/user-attachments/assets/37744bd5-4b0d-45de-8ba7-a698c5453e87" />
 
