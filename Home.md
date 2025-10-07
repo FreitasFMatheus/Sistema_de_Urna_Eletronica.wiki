@@ -222,31 +222,31 @@ O projeto será dividido nas seguintes fases, focadas na modelagem:
 
 UC-G01 – Cadastrar UEv
 
-<img width="554" height="435" alt="image" src="https://github.com/user-attachments/assets/e31bcf3f-c6b2-4403-85ef-26b4df30e4eb" />
+<img width="489" height="532" alt="image" src="https://github.com/user-attachments/assets/213e9e4e-1e4a-48c0-822c-410de6d6dd88" />
 
 UC-G02 – Cadastrar Candidatos
 
-<img width="987" height="475" alt="image" src="https://github.com/user-attachments/assets/6ca338b5-844a-47db-a13d-265a044c652e" />
+<img width="980" height="487" alt="image" src="https://github.com/user-attachments/assets/55ca7e7e-f5ae-4e15-9901-72ae69321658" />
 
 UC-G03 – Cadastrar Eleitores
 
-<img width="767" height="424" alt="image" src="https://github.com/user-attachments/assets/27f53d05-b854-4f71-bbbe-3079cbd4dbc0" />
+<img width="795" height="416" alt="image" src="https://github.com/user-attachments/assets/454271e9-e3f7-4e9e-9bdf-967cd3c85a2a" />
 
 UC-G04 – Preparar Eleição
 
-<img width="742" height="493" alt="image" src="https://github.com/user-attachments/assets/9ee3e4ad-5d1e-4433-9c12-217c855c2f4d" />
+<img width="740" height="458" alt="image" src="https://github.com/user-attachments/assets/83388d9a-7fd3-4b24-860c-2867e432dfa2" />
 
 UC-G05 – Receber Resultados
 
-<img width="656" height="445" alt="image" src="https://github.com/user-attachments/assets/97525cfc-77a9-432c-9210-a0fd05f94cac" />
+<img width="721" height="445" alt="image" src="https://github.com/user-attachments/assets/c28eab17-ce09-4f2b-a73c-0f8b9cf4dea7" />
 
 UC-G06 – Totalizar Votos
 
-<img width="703" height="492" alt="image" src="https://github.com/user-attachments/assets/cf92aa3e-3b54-4ec7-b3a4-af9119eb450d" />
+<img width="752" height="458" alt="image" src="https://github.com/user-attachments/assets/d4be1745-f586-496a-a6f0-e56155ac2084" />
 
 UC-G07 – Encerrar Votação
 
-<img width="645" height="443" alt="image" src="https://github.com/user-attachments/assets/c380d8be-88ff-4310-a559-658e52024893" />
+<img width="651" height="416" alt="image" src="https://github.com/user-attachments/assets/7ebda57a-3ad0-421c-884b-78d57ed48b43" />
 
 
 
@@ -255,23 +255,23 @@ UC-G07 – Encerrar Votação
 
 UC-V01 – Autenticar Eleitor
 
-<img width="524" height="522" alt="image" src="https://github.com/user-attachments/assets/793a6363-08f1-46b7-9391-777bda8ae184" />
+<img width="516" height="533" alt="image" src="https://github.com/user-attachments/assets/6bfa220a-559b-4f91-88d9-d9ecb441804d" />
 
 UC-V02 – Registrar Voto
 
-<img width="596" height="445" alt="image" src="https://github.com/user-attachments/assets/eeb6590d-ce28-4329-bd11-a91ee18251bb" />
+<img width="597" height="445" alt="image" src="https://github.com/user-attachments/assets/9ba474ef-2fb6-4fa4-9151-1e6049292169" />
 
 UC-V03 – Corrigir Voto (extensão de Registrar Voto)
 
-<img width="615" height="440" alt="image" src="https://github.com/user-attachments/assets/523c2a68-d3a1-45cc-90fa-c36eca54dd4e" />
+<img width="597" height="445" alt="image" src="https://github.com/user-attachments/assets/26bfc602-2782-4283-a964-0a8609510639" />
 
 UC-V04 – Votar em Branco (extensão de Registrar Voto)
 
-<img width="540" height="332" alt="image" src="https://github.com/user-attachments/assets/376beda7-294d-4228-8a07-26cc2b0e3d89" />
+<img width="552" height="316" alt="image" src="https://github.com/user-attachments/assets/2545ee8c-7d8f-4a34-90ee-f0bbc8e4e796" />
 
 UC-V05 – Votar Nulo (extensão de Registrar Voto)
 
-<img width="562" height="477" alt="image" src="https://github.com/user-attachments/assets/360c2dc0-b009-4577-ad4e-ee255f5b53b7" />
+<img width="601" height="462" alt="image" src="https://github.com/user-attachments/assets/ed6d24f3-d9ec-40dd-9aa6-f34748d7d449" />
 
 
 
