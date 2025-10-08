@@ -290,3 +290,15 @@ UC-DB03 - Recebe dados da Eleição:
 
 <img width="674" height="331" alt="image" src="https://github.com/user-attachments/assets/37744bd5-4b0d-45de-8ba7-a698c5453e87" />
 
+---
+
+## Diagrama de Estados
+
+# UEg Ciclo de vida da eleição
+
+<img width="1000" height="1081" alt="image" src="https://github.com/user-attachments/assets/557a0990-8303-4a1c-adca-08297bc0bda1" />
+
+# UEv Seção de votação do eleitor
+
+<img width="1805" height="420" alt="image" src="https://github.com/user-attachments/assets/dabe2d9b-6078-4475-8f6c-d3918bc277f9" />
+
