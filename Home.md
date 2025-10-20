@@ -97,8 +97,7 @@ Nota: a nomenclatura UEg e UEv nos campos abaixo são apenas para identificaçã
 
 ## UEg Casos
 
-<img width="478" height="525" alt="image" src="https://github.com/user-attachments/assets/aa604c6c-348e-4ef9-8db3-2193c84a01e9" />
-
+<img width="448" height="490" alt="image" src="https://github.com/user-attachments/assets/882267c1-321a-4a83-af0f-9e59b1c344df" />
 
 **UC-G01 – Cadastrar UEv**  
 Descrição: O administrador cadastra uma nova urna de votação. O Sistema UE (UEg) valida e armazena o registro, atribuindo um identificador único.
@@ -124,12 +123,16 @@ Descrição: O administrador solicita a totalização. O Sistema UE (UEg) soma o
 **UC-G07 – Encerrar Votação**  
 Descrição: Ao final do período de votação, o administrador comanda o encerramento. O Sistema UE (UEg) bloqueia novas autenticações, solicita os boletins de cada UEv e consolida os resultados para envio e auditoria.
 
+**UC-DB01 - **
+
+**UC-DB02 - **
+
+**UC-DB03 - **
 ---
 
 ## UEv Casos
 
-<img width="821" height="258" alt="image" src="https://github.com/user-attachments/assets/1b97f3f1-d174-483d-8f82-8764f09f4532" />
-
+<img width="1000" height="377" alt="image" src="https://github.com/user-attachments/assets/46d8b59e-6f4d-4d30-ae68-0b8dafe89251" />
 
 **UC-V01 – Autenticar Eleitor**  
 Descrição: O eleitor informa seu número de inscrição e realiza validação biométrica. Se os dados forem válidos, o Sistema UE (UEv) habilita o eleitor para votar.
