@@ -279,6 +279,10 @@ UC-V05 – Votar Nulo (extensão de Registrar Voto)
 
 <img width="601" height="462" alt="image" src="https://github.com/user-attachments/assets/ed6d24f3-d9ec-40dd-9aa6-f34748d7d449" />
 
+UC-V06 – Enviar resultado para UEg
+
+<img width="538" height="331" alt="image" src="https://github.com/user-attachments/assets/bc5bb03b-a304-4a64-81ad-c9918e038abb" />
+
 
 
 ---
