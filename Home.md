@@ -103,12 +103,10 @@ Nota: a nomenclatura UEg e UEv nos campos abaixo são apenas para identificaçã
 Descrição: O administrador cadastra uma nova urna de votação. O Sistema UE (UEg) valida e armazena o registro, atribuindo um identificador único.
 
 **UC-G02 – Cadastrar Candidatos**  
-Descrição: O administrador informa dados do candidato vindo do banco de dados descrito em UC-DB02 (cargo, nome, apelido, número, fotografia). O Sistema UE (UEg) valida e salva o registro, preparando a lista para envio às urnas de votação.  
-*Obs.: Relaciona-se a **UC-DB02 – Enviar dados de Candidatos**.*
+Descrição: O Administrador cadastra os candidatos da eleição consultando o banco de dados da empresa, que contém as informações oficiais dos funcionários que podem concorrer (cargo, nome, apelido, número, fotografia). O Sistema UE (UEg) recebe esses dados fornecidos pelo Administrador, valida as informações do candidato e registra o candidato como apto a participar da eleição. Ao final, o Sistema UE prepara a lista consolidada de candidatos para envio às urnas de votação (UEv).
 
 **UC-G03 – Cadastrar Eleitores**  
-Descrição: O administrador importa/verifica a lista de eleitores a partir do banco de dados existente descrito em UC-DB02. O Sistema UE (UEg) valida os documentos e vincula os eleitores ao pleito.  
-*Obs.: Relaciona-se a **UC-DB01 – Enviar dados de Eleitores**.*
+Descrição: O Administrador cadastra os eleitores autorizados a votar importando e verificando a lista de funcionários a partir do banco de dados da empresa. O Sistema UE (UEg) valida os documentos e dados de identificação recebidos, confirma quais funcionários estão habilitados a votar e vincula cada eleitor ao pleito e à urna correspondente. Esse vínculo impede que um mesmo funcionário vote mais de uma vez.
 
 **UC-G04 – Preparar Eleição**  
 Descrição: O administrador reúne listas de candidatos e eleitores, gera pacotes assinados e envia para as urnas de votação. Cada UEv é marcada como pronta para operar.
@@ -117,17 +115,12 @@ Descrição: O administrador reúne listas de candidatos e eleitores, gera pacot
 Descrição: Após o encerramento da votação, cada UEv transmite o boletim de resultados. O Sistema UE (UEg) recebe, valida as assinaturas e integra os dados.
 
 **UC-G06 – Totalizar Votos**  
-Descrição: O administrador solicita a totalização. O Sistema UE (UEg) soma os boletins de todas as urnas, contabiliza votos válidos, brancos, nulos e ausentes, e gera relatórios consolidados para ser enviado para banco de dados da empresa descrito em UC-DB03.  
-*Obs.: Relaciona-se a **UC-DB03 – Receber dados da Eleição**.*
+Descrição: O Administrador solicita a totalização dos resultados da eleição. O Sistema UE (UEg) soma os boletins recebidos de todas as urnas de votação (UEv), contabiliza votos válidos, votos em branco, votos nulos e ausentes, e gera um relatório consolidado com o resultado final da eleição. Esse resultado consolidado é então enviado de volta para o banco de dados da empresa, para registro institucional do processo, sem expor a relação entre cada eleitor individual e seu voto.
 
 **UC-G07 – Encerrar Votação**  
 Descrição: Ao final do período de votação, o administrador comanda o encerramento. O Sistema UE (UEg) bloqueia novas autenticações, solicita os boletins de cada UEv e consolida os resultados para envio e auditoria.
 
-**UC-DB01 - **
 
-**UC-DB02 - **
-
-**UC-DB03 - **
 ---
 
 ## UEv Casos
@@ -149,8 +142,9 @@ Descrição: O eleitor seleciona a opção “Branco” e o Sistema UE (UEv) reg
 **UC-V05 – Votar Nulo (extensão de Registrar Voto)**  
 Descrição: O eleitor digita um número inválido, confirma, e o Sistema UE (UEv) registra o voto nulo.
 
-**UC-V06 – Enviar votos para UEg
-Descrição: A UEv ao receber a confirmação de eleição finalizada deve enviar os votos a UEg
+
+**UC-V06 – Enviar votos para UEg**  
+Descrição: A UEv ao receber a confirmação de eleição finalizada deve enviar os votos a UEg.
 
 
 
@@ -211,8 +205,7 @@ O projeto será dividido nas seguintes fases, focadas na modelagem:
 
 ## 8. Diagrama de Classes:
 
-<img width="654" height="2410" alt="image" src="https://github.com/user-attachments/assets/22d7e954-12e5-498d-a441-a916de8a18e4" />
-
+<img width="654" height="2410" alt="image" src="https://github.com/user-attachments/assets/2589868c-fe00-4601-b52c-4b358ad994a5" />
 
 ---
 
@@ -302,11 +295,33 @@ UC-DB03 - Recebe dados da Eleição:
 
 ## Diagrama de Estados
 
-### UEg Ciclo de vida da eleição
+### UEg Ciclo de vida da eleição (POV UEg)
 
-<img width="1000" height="1081" alt="image" src="https://github.com/user-attachments/assets/557a0990-8303-4a1c-adca-08297bc0bda1" />
+<img width="630" height="1148" alt="image" src="https://github.com/user-attachments/assets/c81fefb6-71be-40c7-bf36-d13d93f58b26" />
 
-### UEv Seção de votação do eleitor
+### UEv Seção de votação do eleitor (POV UEv)
 
-<img width="1805" height="420" alt="image" src="https://github.com/user-attachments/assets/dabe2d9b-6078-4475-8f6c-d3918bc277f9" />
+<img width="663" height="1161" alt="image" src="https://github.com/user-attachments/assets/b3d42940-dd4f-499a-9ca9-6b2b42a4e207" />
+
+
+---
+
+## Diagrama de Atividades:
+
+### Diagrama de Atividades – Fluxo de Votação (UEv)
+Mostra a interação entre Eleitor e Sistema UEv durante o processo de votação, cobrindo UC-V01 a UC-V05.
+
+<img width="1211" height="1867" alt="image" src="https://github.com/user-attachments/assets/82a39e6e-8c2b-4496-95c6-d208109389a6" />
+
+
+### Diagrama de Atividades – Encerramento e Apuração (UEg)
+Mostra a interação entre Administrador, Sistema UEg, Sistema UEv e banco de dados institucional no fechamento da eleição, cobrindo UC-G07, UC-V06, UC-G05 e UC-G06.
+
+<img width="551" height="1150" alt="image" src="https://github.com/user-attachments/assets/75dea017-dc49-4133-8f61-cca609b9c76b" />
+
+
+
+## Diagrama de Componentes – Sistema de Urna Eletrônica
+
+<img width="1300" height="679" alt="image" src="https://github.com/user-attachments/assets/9e727de4-6fae-40dd-a27a-321984d407fc" />
 
