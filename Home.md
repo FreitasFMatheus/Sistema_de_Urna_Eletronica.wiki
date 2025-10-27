@@ -97,7 +97,7 @@ Nota: a nomenclatura UEg e UEv nos campos abaixo são apenas para identificaçã
 
 ## UEg Casos
 
-<img width="448" height="490" alt="image" src="https://github.com/user-attachments/assets/882267c1-321a-4a83-af0f-9e59b1c344df" />
+<img width="482" height="521" alt="image" src="https://github.com/user-attachments/assets/2ae0dc6a-5eba-4f27-986a-7f32d9e4617a" />
 
 **UC-G01 – Cadastrar UEv**  
 Descrição: O administrador cadastra uma nova urna de votação. O Sistema UE (UEg) valida e armazena o registro, atribuindo um identificador único.
@@ -132,7 +132,7 @@ Descrição: Ao final do período de votação, o administrador comanda o encerr
 
 ## UEv Casos
 
-<img width="1000" height="377" alt="image" src="https://github.com/user-attachments/assets/46d8b59e-6f4d-4d30-ae68-0b8dafe89251" />
+<img width="1126" height="492" alt="image" src="https://github.com/user-attachments/assets/321fdc30-a2ec-4800-9d40-79807e15125d" />
 
 **UC-V01 – Autenticar Eleitor**  
 Descrição: O eleitor informa seu número de inscrição e realiza validação biométrica. Se os dados forem válidos, o Sistema UE (UEv) habilita o eleitor para votar.
@@ -148,6 +148,9 @@ Descrição: O eleitor seleciona a opção “Branco” e o Sistema UE (UEv) reg
 
 **UC-V05 – Votar Nulo (extensão de Registrar Voto)**  
 Descrição: O eleitor digita um número inválido, confirma, e o Sistema UE (UEv) registra o voto nulo.
+
+**UC-V06 – Enviar votos para UEg
+Descrição: A UEv ao receber a confirmação de eleição finalizada deve enviar os votos a UEg
 
 
 
