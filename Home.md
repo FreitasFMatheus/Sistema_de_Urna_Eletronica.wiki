@@ -248,7 +248,8 @@ UC-G07 – Encerrar Votação
 
 
 ---
-## UEv casos:
+
+## 10. UEv casos:
 
 UC-V01 – Autenticar Eleitor
 
@@ -277,7 +278,7 @@ UC-V06 – Enviar resultado para UEg
 
 
 ---
-## Banco de dados casos:
+## 11. Banco de dados casos:
 
 UC-DB01 - Enviar dados de Eleitores:
 
@@ -293,7 +294,7 @@ UC-DB03 - Recebe dados da Eleição:
 
 ---
 
-## Diagrama de Estados
+## 12. Diagrama de Estados
 
 ### UEg Ciclo de vida da eleição (POV UEg)
 
@@ -306,7 +307,7 @@ UC-DB03 - Recebe dados da Eleição:
 
 ---
 
-## Diagrama de Atividades:
+## 13. Diagrama de Atividades:
 
 ### Diagrama de Atividades – Fluxo de Votação (UEv)
 Mostra a interação entre Eleitor e Sistema UEv durante o processo de votação, cobrindo UC-V01 a UC-V05.
@@ -321,7 +322,7 @@ Mostra a interação entre Administrador, Sistema UEg, Sistema UEv e banco de da
 
 
 
-## Diagrama de Componentes – Sistema de Urna Eletrônica
+## 14. Diagrama de Componentes – Sistema de Urna Eletrônica
 
 <img width="1300" height="679" alt="image" src="https://github.com/user-attachments/assets/9e727de4-6fae-40dd-a27a-321984d407fc" />
 
