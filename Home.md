@@ -215,7 +215,7 @@ O projeto será dividido nas seguintes fases, focadas na modelagem:
 
 
 
-## UEg Casos:
+### UEg Casos:
 
 UC-G01 – Cadastrar UEv
 
@@ -249,7 +249,7 @@ UC-G07 – Encerrar Votação
 
 ---
 
-## 10. UEv casos:
+### UEv casos:
 
 UC-V01 – Autenticar Eleitor
 
@@ -278,7 +278,7 @@ UC-V06 – Enviar resultado para UEg
 
 
 ---
-## 11. Banco de dados casos:
+###. Banco de dados casos:
 
 UC-DB01 - Enviar dados de Eleitores:
 
@@ -294,7 +294,7 @@ UC-DB03 - Recebe dados da Eleição:
 
 ---
 
-## 12. Diagrama de Estados
+## 10. Diagrama de Estados
 
 ### UEg Ciclo de vida da eleição (POV UEg)
 
@@ -307,7 +307,7 @@ UC-DB03 - Recebe dados da Eleição:
 
 ---
 
-## 13. Diagrama de Atividades:
+## 11. Diagrama de Atividades:
 
 ### Diagrama de Atividades – Fluxo de Votação (UEv)
 Mostra a interação entre Eleitor e Sistema UEv durante o processo de votação, cobrindo UC-V01 a UC-V05.
@@ -322,7 +322,7 @@ Mostra a interação entre Administrador, Sistema UEg, Sistema UEv e banco de da
 
 
 
-## 14. Diagrama de Componentes – Sistema de Urna Eletrônica
+## 12. Diagrama de Componentes – Sistema de Urna Eletrônica
 
 <img width="1300" height="679" alt="image" src="https://github.com/user-attachments/assets/9e727de4-6fae-40dd-a27a-321984d407fc" />
 
