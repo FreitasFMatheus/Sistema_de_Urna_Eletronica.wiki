@@ -211,9 +211,7 @@ O projeto será dividido nas seguintes fases, focadas na modelagem:
 
 ## 8. Diagrama de Classes:
 
-<img width="1327" height="766" alt="image" src="https://github.com/user-attachments/assets/5127f63d-a2c2-46aa-a50a-9d022ebff7d7" />
-
-
+<img width="654" height="2410" alt="image" src="https://github.com/user-attachments/assets/22d7e954-12e5-498d-a441-a916de8a18e4" />
 
 
 ---
